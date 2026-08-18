@@ -8,6 +8,8 @@
   </a>
 </p>
 ### 👨🏻‍💻 &nbsp;About Me
+<h2 align="left" >👨🏻‍💻 &nbsp;About Me</h2>
+
 
 
 * 💻 Full-Stack .NET & Angular Developer
